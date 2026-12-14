@@ -675,6 +675,7 @@ Overseas
 * [Maria Apostolaki](https://netsyn.princeton.edu/) (Princeton University/United States)
 * [Rachel Greenstadt](https://engineering.nyu.edu/faculty/rachel-greenstadt) (New York University/United States)
 * [Nicholas Carlini](https://nicholas.carlini.com/) (Anthropic/United States)
+* [Marco Mellia](https://www.telematica.polito.it/member/marco-mellia/) (Politecnico di Torino/Italy)
 </details>
 
 <!-- Wait dor updating
@@ -718,6 +719,7 @@ https://dilidonglong.com/2019/04/26/tshark%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/
 * [CICFlowMeter](https://github.com/ahlashkari/CICFlowMeter)
 * [LLMShark](https://github.com/ajcasagrande/llmshark)
 * [Darkflow (DF)](https://github.com/das-lab/darkflow)
+* [SiLK (the System for Internet-Level Knowledge)](https://tools.netsa.cert.org/silk/)
 
 # News and Updates
 **Version 2.0**
