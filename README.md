@@ -263,6 +263,7 @@ Fingerprinting (SWF))(2023)
 * [Achieving Interpretable DL-based Web Attack Detection through Malicious Payload Localization](https://www.ndss-symposium.org/ndss2026/accepted-papers/). Peiyang Li. `NDSS 2026`. [[code]](https://github.com/Sec-AI-research/WebSpotter)
 * [TIPSO-GAN: Malicious Network Traffic Detection Using a Novel Optimized Generative Adversarial Network](https://www.ndss-symposium.org/ndss2026/accepted-papers/). Ernest Akpaku. `NDSS 2026`.
 * [NetRadar: Enabling Robust Carpet Bombing DDoS Detection](https://www.ndss-symposium.org/ndss-paper/netradar-enabling-robust-carpet-bombing-ddos-detection/). Junchen Pan. `NDSS 2026`. [[code]](https://zenodo.org/records/17918706)
+* [DoLLM: Mining Inter-Flow Correlations by Pretrained Language Models to Detect Carpet Bombing DDoS](https://ieeexplore.ieee.org/abstract/document/11827443). Qingyang Li. `ToN 2026`.
 * [Training with Only 1.0‰ Samples: Malicious Traffic Detection via Cross-Modality Feature Fusion](https://dl.acm.org/doi/pdf/10.1145/3719027.3765143). Chuanpu Fu. `CCS 2025`. [[code]](https://github.com/fuchuanpu/TFusion)
 * [Robust Detection of Malicious Encrypted Traffic via Contrastive Learning](https://ieeexplore.ieee.org/abstract/document/10964328). Meng Shen. `TIFS 2025`.
 * [Trident: A Universal Framework for Fine-Grained and Class-Incremental Unknown Traffic Detection](https://dl.acm.org/doi/10.1145/3589334.3645407). Secbrain. `WWW 2024`. [[code]](https://github.com/Secbrain/Trident/)
@@ -408,6 +409,7 @@ Fingerprinting (SWF))(2023)
     * [A Few Shots Traffic Classification with mini-FlowPic Augmentations](https://dl.acm.org/doi/10.1145/3517745.3561436). Eyal Horowicz. `IMC 2022`. [[code]](https://github.com/eyalho/mini-flowpic-traffic-classification)
     * [Triplet Fingerprinting: More Practical and Portable Website Fingerprinting with N-shot Learning](https://dl.acm.org/doi/abs/10.1145/3319535.3354217). Payap Sirinam. `CCS 2019`. [[code]](https://github.com/triplet-fingerprinting/tf) (N-shot Learning)
 * Open-set
+    * [FlowETC: Behavioral Modeling and Adaptive Decision for Encrypted Traffic Classification](https://ieeexplore.ieee.org/abstract/document/11816308). Zixu Huang. `ToN 2026`.
     * [Trafficllm: Llms for Improved Open-Set Encrypted Traffic Analysis](https://www.sciencedirect.com/science/article/pii/S1389128625008138). Yasod Ginige. `Computer Networks 2025`. [[code]](https://github.com/YasodGinige/TrafficLLM)
     * [Reliable Open-Set Network Traﬃc Classification](https://ieeexplore.ieee.org/abstract/document/10900396). Xueman Wang. `TIFS 2025`.
     * [TrafficGPT: An LLM Approach for Open-Set Encrypted Traffic Classification](https://dl.acm.org/doi/abs/10.1145/3674213.3674217). Yasod Ginige. `AINTEC 2024`. [[code]](https://github.com/YasodGinige/TrafficGPT)
@@ -479,6 +481,7 @@ Fingerprinting (SWF))(2023)
     * [Towards IP-based Geolocation via Fine-grained and Stable Webcam Landmarks](https://dl.acm.org/doi/10.1145/3366423.3380216). Zhihao Wang. `WWW 2020`.
     * [Server-Side Traffic Analysis Reveals Mobile Location Information over the Internet](https://ieeexplore.ieee.org/document/8413110). Keen Sung. `IEEE Transactions on Mobile Computing 2018`.
 * IPv6
+    * [IPv6 Address Correlation Attacks on Encrypted Traffic via Self-Supervised Contrastive Learning](https://ieeexplore.ieee.org/abstract/document/11814056). Yang Li. `TIFS 2026`.
     * [IPv6 Prefix Target Generation through Pattern and Distribution Learning using Vision-Transformer and Guided-Diffusion](https://ieeexplore.ieee.org/document/11044676). Yaochen Ren. `INFOCOM 2025`.
     * [6GAN: IPv6 Multi-Pattern Target Generation via Generative Adversarial Nets with Reinforcement Learning](https://ieeexplore.ieee.org/document/9488912). Tianyu Cui. `INFOCOM 2021`. [[code]](https://github.com/CuiTianyu961030/6GAN)
     * [SiamHAN: IPv6 Address Correlation Attacks on TLS Encrypted Traffic via Siamese Heterogeneous Graph Attention Network](https://www.usenix.org/conference/usenixsecurity21/presentation/cui). Tianyu Cui. `USENIX Security 2021`. [[code]](https://github.com/CuiTianyu961030/SiamHAN)
@@ -646,6 +649,7 @@ Southeast University/China
 * [Zhihong Tian](https://scholar.google.com/citations?user=oy9xqxcAAAAJ&hl=en) (Guangzhou University/China)
 * [Qiao Xiang](https://qiaoxiang.me/) (Xiamen University/China)
 * [Xiapu Luo](https://www4.comp.polyu.edu.hk/~csxluo/) (The Hong Kong Polytechnic University/China)
+* [Kaiping Xue](https://faculty.ustc.edu.cn/kpxue/zh_CN/index.htm) (University of Science and Technology of China/China)
 </details>
   
 <details>
