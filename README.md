@@ -224,6 +224,7 @@ Fingerprinting (SWF))(2023)
 ## General Encrypted Traffic Classification
 ### Applied Pre-training/LLMs
 * [Versatile yet Efficient Network Traffic Analysis: Offloading Network Foundation Model to SmartNIC](https://arxiv.org/abs/2508.02001). Chungang Lin. `NDSS 2027`. [[code]](https://github.com/lincgcg/Nepco)
+* [TLS-DualView: Protocol-Visible Byte and Record-Level Behavior Modeling for Versatile TLS Traffic Classification](https://www.computer.org/csdl/proceedings-article/sp/2027/553600b667/2lvCVp5B5ni). Yunming Gu. `S&P 2027`. [[code]](https://github.com/Gym1013/TLS-DualView)
 * [PROTEUS: A Context-Aware Flow Representation with Pre-training Model for Out-of-Distribution Encrypted Traffic Classification](TBD). Wenqi Dong. `KDD 2027`.
 * [Tracegram: Framing Trace-Level Traffic Analysis with Temporally-Aware Multiple Instance Learning](https://www.usenix.org/conference/usenixsecurity26/presentation/qu). Jian Qu. `USENIX Security 2026`. [[code]](https://zenodo.org/records/17978903)
 * [BTRFormer: Hierarchical Learning of Encrypted Traffic Using a Masked Autoencoder with Block-Based Traffic Representation](https://ieeexplore.ieee.org/abstract/document/11192383). Junnan Yin. `ICNP 2025`. [[code]](https://github.com/yyyjn/BTRFormer)
@@ -375,6 +376,7 @@ Fingerprinting (SWF))(2023)
     * [EVS2vec: A Low-dimensional Embedding Method for Encrypted Video Stream Analysis](https://ieeexplore.ieee.org/document/10287432). Luming Yang. `SECON 2023`
     * [Walls Have Ears: Traffic-based Side-channel Attack in Video Streaming](https://ieeexplore.ieee.org/abstract/document/8486211). Jiaxi Gu. `IEEE INFOCOM 2018`.
 * LLMs Privacy Analysis
+    * [Can We Trust LLM Security Research? A Reproducibility Study of Large Language Model Security Papers in Tier-1 Security Conferences](https://www.computer.org/csdl/proceedings-article/sp/2027/553600a773/2lvCUJWTCxy). Zeyuan Chen. `S&P 2027`. [[code]](https://github.com/TrustAIRLab/LLM_Reproducibility)
     * [Network-Level Prompt and Trait Leakage in Local Research Agents](https://www.usenix.org/conference/usenixsecurity26/presentation/jeong). Hyejun Jeong. `USENIX Security 2026`. [[code]](https://github.com/umass-aisec/wra)
     * [From Length to Content: Token-Length Side-Channel Attacks on Merged LLM API Outputs](https://www.usenix.org/conference/usenixsecurity26/presentation/li-sijia). Sijia Li. `USENIX Security 2026`. [[code]](https://zenodo.org/records/20554369)
     * [IOValve: Leakage-Free I/O Sandbox for Large-Scale Untrusted Data Processing](https://dl.acm.org/doi/10.1145/3719027.3765121). Sangho Lee. `CCS 2025`.
@@ -598,22 +600,23 @@ Harbin Institute of Technology/China
     
 <details>
 <summary>
-Xi'an Jiaotong University/China
-</summary>
-    
-* [Xiaohong Guan](https://www.xjtu.edu.cn/jsnr.jsp?wbtreeid=1632&wbwbxjtuteacherid=502)
-* [Chao Shen](https://gr.xjtu.edu.cn/web/cshen)
-* [Xiaobo Ma](https://gr.xjtu.edu.cn/xma.cs/)
-</details>
-    
-<details>
-<summary>
 Shanghai Jiao Tong University/China
 </summary>
     
 * [Guoxing Chen](https://donnod.github.io/)
 * [Haojin Zhu](https://nsec.sjtu.edu.cn/~hjzhu/)
 * [Dawu Gu](https://www.cs.sjtu.edu.cn/jiaoshiml/gudawu)
+* [Jianhua Li](https://zias.sjtu.edu.cn/info/2853/13748.htm)
+</details>
+
+<details>
+<summary>
+Xi'an Jiaotong University/China
+</summary>
+    
+* [Xiaohong Guan](https://www.xjtu.edu.cn/jsnr.jsp?wbtreeid=1632&wbwbxjtuteacherid=502)
+* [Chao Shen](https://gr.xjtu.edu.cn/web/cshen)
+* [Xiaobo Ma](https://gr.xjtu.edu.cn/xma.cs/)
 </details>
 
 <details>
