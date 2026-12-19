@@ -377,6 +377,7 @@ Fingerprinting (SWF))(2023)
     * [Walls Have Ears: Traffic-based Side-channel Attack in Video Streaming](https://ieeexplore.ieee.org/abstract/document/8486211). Jiaxi Gu. `IEEE INFOCOM 2018`.
 * LLMs Privacy Analysis
     * [Can We Trust LLM Security Research? A Reproducibility Study of Large Language Model Security Papers in Tier-1 Security Conferences](https://www.computer.org/csdl/proceedings-article/sp/2027/553600a773/2lvCUJWTCxy). Zeyuan Chen. `S&P 2027`. [[code]](https://github.com/TrustAIRLab/LLM_Reproducibility)
+    * [ANT: A Multi-Granularity Network Traffic Dataset and Benchmark for Agents Behavior Auditing](https://arxiv.org/pdf/2610.06514). Fan Li. `ICLR 2027`. [[code]](https://anonymous.4open.science/r/ant-main-suite-7BC0/README.md)
     * [Network-Level Prompt and Trait Leakage in Local Research Agents](https://www.usenix.org/conference/usenixsecurity26/presentation/jeong). Hyejun Jeong. `USENIX Security 2026`. [[code]](https://github.com/umass-aisec/wra)
     * [From Length to Content: Token-Length Side-Channel Attacks on Merged LLM API Outputs](https://www.usenix.org/conference/usenixsecurity26/presentation/li-sijia). Sijia Li. `USENIX Security 2026`. [[code]](https://zenodo.org/records/20554369)
     * [IOValve: Leakage-Free I/O Sandbox for Large-Scale Untrusted Data Processing](https://dl.acm.org/doi/10.1145/3719027.3765121). Sangho Lee. `CCS 2025`.
